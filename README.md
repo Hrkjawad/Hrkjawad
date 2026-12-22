@@ -10,6 +10,7 @@ and build websites that help businesses grow online.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hrkjawad/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hrkjawaddev@gmail.com)
 [![Office Master on Google Play](https://img.shields.io/badge/Office_Master-Google_Play-01875F?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.officemaster.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-FAFC04?style=for-the-badge&labelColor=0F1741)](https://hrkjawad.netlify.app)
 
 </div>
 
@@ -61,7 +62,7 @@ A private Flutter Web system for the CSE faculty of Leading University. Staff up
 | 🖨️ **PDF report** | Builds one combined faculty report to preview, print or share |
 | ☁️ **Cloud data** | Keeps teacher and course data in Cloud Firestore |
 
-*Team project. The code is private.*
+*Team project*
 
 ---
 
